@@ -1,6 +1,6 @@
 # Moon-miner
 
-We used Unity Colab as VCS so most of the commits are "invisible" in git
+I used Unity Colab as VCS so most of the commits are "invisible" in git
 
 # Tutorial for installing Game
 
@@ -10,10 +10,6 @@ We used Unity Colab as VCS so most of the commits are "invisible" in git
 4) Click twice on Moon Miner.exe
 5) Enjoy the game ^^
 
-
-
-# Pitch
-Check out the [video](https://youtu.be/vMU5VqDf8J0)
 
 # About the game
 
